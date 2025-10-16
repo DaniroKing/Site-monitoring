@@ -1,0 +1,7 @@
+server:
+  port: "8080"
+
+monitor:
+  default_interval: 60
+  timeout: 10
+  slow_threshold: 1000
